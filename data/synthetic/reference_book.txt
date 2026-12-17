@@ -1,0 +1,59 @@
+# Dog
+A dog is a domesticated mammal. Dogs include many breeds with different sizes, coats and working roles. This reference describes the beagle, poodle and husky as examples of dog breeds. It is not a complete catalogue of breeds.
+
+# Beagle
+A beagle is a dog breed associated with scent tracking. Beagles have short coats and hanging ears. Their hunting role involves following a scent trail. This entry describes one breed, not every hunting dog.
+
+# Poodle
+A poodle is a dog breed with a curly coat. Poodles occur in different sizes. Regular grooming helps maintain the coat. A curly coat alone is not a reliable way to identify every dog breed.
+
+# Husky
+A husky is a dog breed associated with pulling sleds. Huskies have thick coats and are adapted to work in cold conditions. A husky and a poodle are both dogs, but their working roles and coats differ.
+
+# Bat: animal
+A bat is a flying mammal with wings formed by skin stretched over elongated fingers. Many bats use echolocation to locate objects. This animal meaning is different from the sports implement.
+
+# Bat: sports
+A bat is an implement used to strike a ball in games such as cricket and baseball. Its shape and material depend on the sport. This meaning refers to equipment rather than a flying mammal.
+
+# Seal: animal
+A seal is a marine mammal with flippers. Seals spend time in water and rest on land or ice. This animal meaning is different from a closure used to prevent leaks.
+
+# Seal: closure
+A seal is a closure that prevents liquid or gas from passing through a joint. A rubber ring can form a seal around a pipe connection. This meaning concerns a barrier rather than an animal.
+
+# Crane: bird
+A crane is a bird with long legs and a long neck. Cranes often feed in wetlands. The word crane also names a lifting machine, which is described in a separate entry.
+
+# Crane: machine
+A crane is a machine used to lift and move heavy loads. A construction crane may use cables and a rotating arm. This meaning concerns machinery rather than a wetland bird.
+
+# Fox
+A fox is a mammal with a narrow muzzle and a bushy tail. Foxes eat varied foods, including small animals and fruit. This short definition does not describe every fox species.
+
+# Owl
+An owl is a bird of prey. Many owls are active at night and locate prey using keen hearing and vision. The shape of the feathers can help reduce noise during flight.
+
+# Whale
+A whale is a marine mammal that breathes air. Baleen whales filter food from water, while toothed whales capture prey with teeth. This definition describes two broad groups rather than listing every species.
+
+# Dolphin
+A dolphin is a toothed marine mammal. Dolphins breathe air and many use echolocation underwater. A dolphin is not a fish, although it lives in water.
+
+# Migration
+Migration is the movement of animals between regions, often following a seasonal cycle. Food, breeding and environmental conditions can affect migration. Different species follow different routes.
+
+# Hibernation
+Hibernation is a period of strongly reduced activity and metabolism in some animals. It helps conserve energy when food is scarce. Not every inactive animal is hibernating.
+
+# Monarchy
+A monarchy is a system of government in which a monarch is head of state. The monarch may have extensive powers or a mainly ceremonial role, depending on the political system.
+
+# Republic
+A republic is a system of government in which the head of state is not a hereditary monarch. Institutions and methods of selecting leaders vary. The word alone does not describe every political right in a country.
+
+# Harbor
+A harbor is a sheltered area of water where vessels can anchor. Natural landforms or constructed barriers can protect it from waves. A harbor is a place rather than a type of boat.
+
+# Glacier
+A glacier is a large body of ice that moves slowly under its own weight. Glaciers form where accumulated snow persists and becomes compacted. A glacier is different from seasonal snow on a road.
