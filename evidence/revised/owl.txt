@@ -1,0 +1,11 @@
+$ .venv/bin/python assistant.py ask "What is an owl?"
+
+QUESTION: What is an owl?
+
+Retrieved passages — no generated answer.
+Scores show word similarity, not answer correctness.
+
+[1] Owl   similarity 0.168
+An owl is a bird of prey. Many owls are active at night and locate prey using keen
+hearing and vision. The shape of the feathers can help reduce noise during flight.
+SOURCE: Synthetic General Reference — Test Edition | Owl, excerpt lines 35-35
