@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+/data/raw/
+/data/processed/
+/data/vocabulary/
+/archive/
+/output/
+/course_materials/
