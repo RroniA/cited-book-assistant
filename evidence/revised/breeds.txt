@@ -1,0 +1,12 @@
+$ .venv/bin/python assistant.py ask "What dog breeds are described?"
+
+QUESTION: What dog breeds are described?
+
+Retrieved passages — no generated answer.
+Scores show word similarity, not answer correctness.
+
+[1] Dog   similarity 0.402
+A dog is a domesticated mammal. Dogs include many breeds with different sizes,
+coats and working roles. This reference describes the beagle, poodle and husky as
+examples of dog breeds. It is not a complete catalogue of breeds.
+SOURCE: Synthetic General Reference — Test Edition | Dog, excerpt lines 2-2

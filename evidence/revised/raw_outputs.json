@@ -1,0 +1,1696 @@
+[
+  {
+    "case": {
+      "id": "test01",
+      "split": "test",
+      "category": "specific",
+      "question": "What is a beagle?",
+      "relevant": [
+        "Beagle"
+      ]
+    },
+    "output": {
+      "question": "What is a beagle?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Beagle",
+          "page": null,
+          "char_start": 243,
+          "char_end": 449,
+          "line_start": 5,
+          "line_end": 5,
+          "text": "A beagle is a dog breed associated with scent tracking. Beagles have short coats and hanging ears. Their hunting role involves following a scent trail. This entry describes one breed, not every hunting dog.",
+          "word_count": 34,
+          "id": "2a48ef93aa0c",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Beagle, excerpt lines 5-5",
+          "score": 1.0
+        },
+        {
+          "section": "Dog",
+          "page": null,
+          "char_start": 6,
+          "char_end": 232,
+          "line_start": 2,
+          "line_end": 2,
+          "text": "A dog is a domesticated mammal. Dogs include many breeds with different sizes, coats and working roles. This reference describes the beagle, poodle and husky as examples of dog breeds. It is not a complete catalogue of breeds.",
+          "word_count": 38,
+          "id": "e3a1bcbe1cb8",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Dog, excerpt lines 2-2",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test02",
+      "split": "test",
+      "category": "specific",
+      "question": "Which dog pulls sleds in cold conditions?",
+      "relevant": [
+        "Husky"
+      ]
+    },
+    "output": {
+      "question": "Which dog pulls sleds in cold conditions?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Husky",
+          "page": null,
+          "char_start": 658,
+          "char_end": 858,
+          "line_start": 11,
+          "line_end": 11,
+          "text": "A husky is a dog breed associated with pulling sleds. Huskies have thick coats and are adapted to work in cold conditions. A husky and a poodle are both dogs, but their working roles and coats differ.",
+          "word_count": 37,
+          "id": "de0e4a4387df",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Husky, excerpt lines 11-11",
+          "score": 0.8
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test03",
+      "split": "test",
+      "category": "broad",
+      "question": "What dog breeds are described?",
+      "relevant": [
+        "Dog",
+        "Beagle",
+        "Poodle",
+        "Husky"
+      ]
+    },
+    "output": {
+      "question": "What dog breeds are described?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Dog",
+          "page": null,
+          "char_start": 6,
+          "char_end": 232,
+          "line_start": 2,
+          "line_end": 2,
+          "text": "A dog is a domesticated mammal. Dogs include many breeds with different sizes, coats and working roles. This reference describes the beagle, poodle and husky as examples of dog breeds. It is not a complete catalogue of breeds.",
+          "word_count": 38,
+          "id": "e3a1bcbe1cb8",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Dog, excerpt lines 2-2",
+          "score": 0.666667
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test04",
+      "split": "test",
+      "category": "ambiguous",
+      "question": "What is a seal?",
+      "relevant": [
+        "Seal: animal",
+        "Seal: closure"
+      ]
+    },
+    "output": {
+      "question": "What is a seal?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Seal: closure",
+          "page": null,
+          "char_start": 1465,
+          "char_end": 1653,
+          "line_start": 23,
+          "line_end": 23,
+          "text": "A seal is a closure that prevents liquid or gas from passing through a joint. A rubber ring can form a seal around a pipe connection. This meaning concerns a barrier rather than an animal.",
+          "word_count": 35,
+          "id": "5c33b979f4db",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Seal: closure, excerpt lines 23-23",
+          "score": 1.0
+        },
+        {
+          "section": "Seal: animal",
+          "page": null,
+          "char_start": 1285,
+          "char_end": 1447,
+          "line_start": 20,
+          "line_end": 20,
+          "text": "A seal is a marine mammal with flippers. Seals spend time in water and rest on land or ice. This animal meaning is different from a closure used to prevent leaks.",
+          "word_count": 31,
+          "id": "e62632ef0b31",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Seal: animal, excerpt lines 20-20",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test05",
+      "split": "test",
+      "category": "specific",
+      "question": "How does a rubber ring prevent leaks at a pipe connection?",
+      "relevant": [
+        "Seal: closure"
+      ]
+    },
+    "output": {
+      "question": "How does a rubber ring prevent leaks at a pipe connection?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Seal: closure",
+          "page": null,
+          "char_start": 1465,
+          "char_end": 1653,
+          "line_start": 23,
+          "line_end": 23,
+          "text": "A seal is a closure that prevents liquid or gas from passing through a joint. A rubber ring can form a seal around a pipe connection. This meaning concerns a barrier rather than an animal.",
+          "word_count": 35,
+          "id": "5c33b979f4db",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Seal: closure, excerpt lines 23-23",
+          "score": 0.571429
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test06",
+      "split": "test",
+      "category": "ambiguous",
+      "question": "What is a crane?",
+      "relevant": [
+        "Crane: bird",
+        "Crane: machine"
+      ]
+    },
+    "output": {
+      "question": "What is a crane?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Crane: machine",
+          "page": null,
+          "char_start": 1853,
+          "char_end": 2024,
+          "line_start": 29,
+          "line_end": 29,
+          "text": "A crane is a machine used to lift and move heavy loads. A construction crane may use cables and a rotating arm. This meaning concerns machinery rather than a wetland bird.",
+          "word_count": 31,
+          "id": "568cd8a5b378",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Crane: machine, excerpt lines 29-29",
+          "score": 1.0
+        },
+        {
+          "section": "Crane: bird",
+          "page": null,
+          "char_start": 1669,
+          "char_end": 1834,
+          "line_start": 26,
+          "line_end": 26,
+          "text": "A crane is a bird with long legs and a long neck. Cranes often feed in wetlands. The word crane also names a lifting machine, which is described in a separate entry.",
+          "word_count": 32,
+          "id": "e4ec29459dc3",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Crane: bird, excerpt lines 26-26",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test07",
+      "split": "test",
+      "category": "specific",
+      "question": "What lifts heavy loads on a construction site?",
+      "relevant": [
+        "Crane: machine"
+      ]
+    },
+    "output": {
+      "question": "What lifts heavy loads on a construction site?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Crane: machine",
+          "page": null,
+          "char_start": 1853,
+          "char_end": 2024,
+          "line_start": 29,
+          "line_end": 29,
+          "text": "A crane is a machine used to lift and move heavy loads. A construction crane may use cables and a rotating arm. This meaning concerns machinery rather than a wetland bird.",
+          "word_count": 31,
+          "id": "568cd8a5b378",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Crane: machine, excerpt lines 29-29",
+          "score": 0.6
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test08",
+      "split": "test",
+      "category": "specific",
+      "question": "What is an owl?",
+      "relevant": [
+        "Owl"
+      ]
+    },
+    "output": {
+      "question": "What is an owl?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Owl",
+          "page": null,
+          "char_start": 2214,
+          "char_end": 2379,
+          "line_start": 35,
+          "line_end": 35,
+          "text": "An owl is a bird of prey. Many owls are active at night and locate prey using keen hearing and vision. The shape of the feathers can help reduce noise during flight.",
+          "word_count": 32,
+          "id": "0555d06fd778",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Owl, excerpt lines 35-35",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test09",
+      "split": "test",
+      "category": "specific",
+      "question": "How do baleen whales get food?",
+      "relevant": [
+        "Whale"
+      ]
+    },
+    "output": {
+      "question": "How do baleen whales get food?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Whale",
+          "page": null,
+          "char_start": 2389,
+          "char_end": 2596,
+          "line_start": 38,
+          "line_end": 38,
+          "text": "A whale is a marine mammal that breathes air. Baleen whales filter food from water, while toothed whales capture prey with teeth. This definition describes two broad groups rather than listing every species.",
+          "word_count": 33,
+          "id": "dee54ca2f1a4",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Whale, excerpt lines 38-38",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test10",
+      "split": "test",
+      "category": "specific",
+      "question": "Is a dolphin a fish?",
+      "relevant": [
+        "Dolphin"
+      ]
+    },
+    "output": {
+      "question": "Is a dolphin a fish?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Dolphin",
+          "page": null,
+          "char_start": 2608,
+          "char_end": 2757,
+          "line_start": 41,
+          "line_end": 41,
+          "text": "A dolphin is a toothed marine mammal. Dolphins breathe air and many use echolocation underwater. A dolphin is not a fish, although it lives in water.",
+          "word_count": 26,
+          "id": "261d98b50dd5",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Dolphin, excerpt lines 41-41",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test11",
+      "split": "test",
+      "category": "specific",
+      "question": "What is animal migration?",
+      "relevant": [
+        "Migration"
+      ]
+    },
+    "output": {
+      "question": "What is animal migration?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Hibernation",
+          "page": null,
+          "char_start": 2983,
+          "char_end": 3155,
+          "line_start": 47,
+          "line_end": 47,
+          "text": "Hibernation is a period of strongly reduced activity and metabolism in some animals. It helps conserve energy when food is scarce. Not every inactive animal is hibernating.",
+          "word_count": 27,
+          "id": "462e009b6c7e",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Hibernation, excerpt lines 47-47",
+          "score": 0.5
+        },
+        {
+          "section": "Migration",
+          "page": null,
+          "char_start": 2771,
+          "char_end": 2967,
+          "line_start": 44,
+          "line_end": 44,
+          "text": "Migration is the movement of animals between regions, often following a seasonal cycle. Food, breeding and environmental conditions can affect migration. Different species follow different routes.",
+          "word_count": 26,
+          "id": "5bc27c14b83d",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Migration, excerpt lines 44-44",
+          "score": 0.5
+        },
+        {
+          "section": "Seal: closure",
+          "page": null,
+          "char_start": 1465,
+          "char_end": 1653,
+          "line_start": 23,
+          "line_end": 23,
+          "text": "A seal is a closure that prevents liquid or gas from passing through a joint. A rubber ring can form a seal around a pipe connection. This meaning concerns a barrier rather than an animal.",
+          "word_count": 35,
+          "id": "5c33b979f4db",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Seal: closure, excerpt lines 23-23",
+          "score": 0.5
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test12",
+      "split": "test",
+      "category": "specific",
+      "question": "What is hibernation?",
+      "relevant": [
+        "Hibernation"
+      ]
+    },
+    "output": {
+      "question": "What is hibernation?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Hibernation",
+          "page": null,
+          "char_start": 2983,
+          "char_end": 3155,
+          "line_start": 47,
+          "line_end": 47,
+          "text": "Hibernation is a period of strongly reduced activity and metabolism in some animals. It helps conserve energy when food is scarce. Not every inactive animal is hibernating.",
+          "word_count": 27,
+          "id": "462e009b6c7e",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Hibernation, excerpt lines 47-47",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test13",
+      "split": "test",
+      "category": "specific",
+      "question": "What is a monarchy?",
+      "relevant": [
+        "Monarchy"
+      ]
+    },
+    "output": {
+      "question": "What is a monarchy?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Monarchy",
+          "page": null,
+          "char_start": 3168,
+          "char_end": 3343,
+          "line_start": 50,
+          "line_end": 50,
+          "text": "A monarchy is a system of government in which a monarch is head of state. The monarch may have extensive powers or a mainly ceremonial role, depending on the political system.",
+          "word_count": 31,
+          "id": "11b6d33005cc",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Monarchy, excerpt lines 50-50",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test14",
+      "split": "test",
+      "category": "specific",
+      "question": "Where can vessels anchor in sheltered water?",
+      "relevant": [
+        "Harbor"
+      ]
+    },
+    "output": {
+      "question": "Where can vessels anchor in sheltered water?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Harbor",
+          "page": null,
+          "char_start": 3580,
+          "char_end": 3760,
+          "line_start": 56,
+          "line_end": 56,
+          "text": "A harbor is a sheltered area of water where vessels can anchor. Natural landforms or constructed barriers can protect it from waves. A harbor is a place rather than a type of boat.",
+          "word_count": 33,
+          "id": "da29b3330962",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Harbor, excerpt lines 56-56",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test15",
+      "split": "test",
+      "category": "specific",
+      "question": "What is a glacier?",
+      "relevant": [
+        "Glacier"
+      ]
+    },
+    "output": {
+      "question": "What is a glacier?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Glacier",
+          "page": null,
+          "char_start": 3772,
+          "char_end": 3966,
+          "line_start": 59,
+          "line_end": 59,
+          "text": "A glacier is a large body of ice that moves slowly under its own weight. Glaciers form where accumulated snow persists and becomes compacted. A glacier is different from seasonal snow on a road.",
+          "word_count": 34,
+          "id": "f8ece019c07e",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Glacier, excerpt lines 59-59",
+          "score": 1.0
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test16",
+      "split": "test",
+      "category": "paraphrase",
+      "question": "Which animal can fly using skin stretched over its fingers?",
+      "relevant": [
+        "Bat: animal"
+      ]
+    },
+    "output": {
+      "question": "Which animal can fly using skin stretched over its fingers?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Bat: animal",
+          "page": null,
+          "char_start": 874,
+          "char_end": 1064,
+          "line_start": 14,
+          "line_end": 14,
+          "text": "A bat is a flying mammal with wings formed by skin stretched over elongated fingers. Many bats use echolocation to locate objects. This animal meaning is different from the sports implement.",
+          "word_count": 31,
+          "id": "cc034b56c8f7",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Bat: animal, excerpt lines 14-14",
+          "score": 0.666667
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test17",
+      "split": "test",
+      "category": "paraphrase",
+      "question": "Which canine has a curly coat?",
+      "relevant": [
+        "Poodle"
+      ]
+    },
+    "output": {
+      "question": "Which canine has a curly coat?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Poodle",
+          "page": null,
+          "char_start": 460,
+          "char_end": 648,
+          "line_start": 8,
+          "line_end": 8,
+          "text": "A poodle is a dog breed with a curly coat. Poodles occur in different sizes. Regular grooming helps maintain the coat. A curly coat alone is not a reliable way to identify every dog breed.",
+          "word_count": 35,
+          "id": "58750c8b054e",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Poodle, excerpt lines 8-8",
+          "score": 0.666667
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test18",
+      "split": "test",
+      "category": "unsupported",
+      "question": "Which poodle medicine treats an ear infection?",
+      "relevant": []
+    },
+    "output": {
+      "question": "Which poodle medicine treats an ear infection?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test19",
+      "split": "test",
+      "category": "unsupported",
+      "question": "Who won the 2025 baseball championship?",
+      "relevant": []
+    },
+    "output": {
+      "question": "Who won the 2025 baseball championship?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test20",
+      "split": "test",
+      "category": "unsupported",
+      "question": "What is quantum entanglement?",
+      "relevant": []
+    },
+    "output": {
+      "question": "What is quantum entanglement?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test21",
+      "split": "test",
+      "category": "empty",
+      "question": "",
+      "relevant": []
+    },
+    "output": {
+      "question": "",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test22",
+      "split": "test",
+      "category": "stopwords",
+      "question": "the and is",
+      "relevant": []
+    },
+    "output": {
+      "question": "the and is",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test23",
+      "split": "test",
+      "category": "typo",
+      "question": "What is a glacer?",
+      "relevant": [
+        "Glacier"
+      ]
+    },
+    "output": {
+      "question": "What is a glacer?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test24",
+      "split": "test",
+      "category": "specific",
+      "question": "What animal has a bushy tail and narrow muzzle?",
+      "relevant": [
+        "Fox"
+      ]
+    },
+    "output": {
+      "question": "What animal has a bushy tail and narrow muzzle?",
+      "method": "keyword",
+      "threshold": 0.4,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Fox",
+          "page": null,
+          "char_start": 2032,
+          "char_end": 2206,
+          "line_start": 32,
+          "line_end": 32,
+          "text": "A fox is a mammal with a narrow muzzle and a bushy tail. Foxes eat varied foods, including small animals and fruit. This short definition does not describe every fox species.",
+          "word_count": 31,
+          "id": "2e6a21cf086d",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Fox, excerpt lines 32-32",
+          "score": 0.8
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test01",
+      "split": "test",
+      "category": "specific",
+      "question": "What is a beagle?",
+      "relevant": [
+        "Beagle"
+      ]
+    },
+    "output": {
+      "question": "What is a beagle?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test02",
+      "split": "test",
+      "category": "specific",
+      "question": "Which dog pulls sleds in cold conditions?",
+      "relevant": [
+        "Husky"
+      ]
+    },
+    "output": {
+      "question": "Which dog pulls sleds in cold conditions?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Husky",
+          "page": null,
+          "char_start": 658,
+          "char_end": 858,
+          "line_start": 11,
+          "line_end": 11,
+          "text": "A husky is a dog breed associated with pulling sleds. Huskies have thick coats and are adapted to work in cold conditions. A husky and a poodle are both dogs, but their working roles and coats differ.",
+          "word_count": 37,
+          "id": "de0e4a4387df",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Husky, excerpt lines 11-11",
+          "score": 0.348395
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test03",
+      "split": "test",
+      "category": "broad",
+      "question": "What dog breeds are described?",
+      "relevant": [
+        "Dog",
+        "Beagle",
+        "Poodle",
+        "Husky"
+      ]
+    },
+    "output": {
+      "question": "What dog breeds are described?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Dog",
+          "page": null,
+          "char_start": 6,
+          "char_end": 232,
+          "line_start": 2,
+          "line_end": 2,
+          "text": "A dog is a domesticated mammal. Dogs include many breeds with different sizes, coats and working roles. This reference describes the beagle, poodle and husky as examples of dog breeds. It is not a complete catalogue of breeds.",
+          "word_count": 38,
+          "id": "e3a1bcbe1cb8",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Dog, excerpt lines 2-2",
+          "score": 0.401637
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test04",
+      "split": "test",
+      "category": "ambiguous",
+      "question": "What is a seal?",
+      "relevant": [
+        "Seal: animal",
+        "Seal: closure"
+      ]
+    },
+    "output": {
+      "question": "What is a seal?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Seal: closure",
+          "page": null,
+          "char_start": 1465,
+          "char_end": 1653,
+          "line_start": 23,
+          "line_end": 23,
+          "text": "A seal is a closure that prevents liquid or gas from passing through a joint. A rubber ring can form a seal around a pipe connection. This meaning concerns a barrier rather than an animal.",
+          "word_count": 35,
+          "id": "5c33b979f4db",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Seal: closure, excerpt lines 23-23",
+          "score": 0.309999
+        },
+        {
+          "section": "Seal: animal",
+          "page": null,
+          "char_start": 1285,
+          "char_end": 1447,
+          "line_start": 20,
+          "line_end": 20,
+          "text": "A seal is a marine mammal with flippers. Seals spend time in water and rest on land or ice. This animal meaning is different from a closure used to prevent leaks.",
+          "word_count": 31,
+          "id": "e62632ef0b31",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Seal: animal, excerpt lines 20-20",
+          "score": 0.160501
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test05",
+      "split": "test",
+      "category": "specific",
+      "question": "How does a rubber ring prevent leaks at a pipe connection?",
+      "relevant": [
+        "Seal: closure"
+      ]
+    },
+    "output": {
+      "question": "How does a rubber ring prevent leaks at a pipe connection?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Seal: closure",
+          "page": null,
+          "char_start": 1465,
+          "char_end": 1653,
+          "line_start": 23,
+          "line_end": 23,
+          "text": "A seal is a closure that prevents liquid or gas from passing through a joint. A rubber ring can form a seal around a pipe connection. This meaning concerns a barrier rather than an animal.",
+          "word_count": 35,
+          "id": "5c33b979f4db",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Seal: closure, excerpt lines 23-23",
+          "score": 0.338438
+        },
+        {
+          "section": "Seal: animal",
+          "page": null,
+          "char_start": 1285,
+          "char_end": 1447,
+          "line_start": 20,
+          "line_end": 20,
+          "text": "A seal is a marine mammal with flippers. Seals spend time in water and rest on land or ice. This animal meaning is different from a closure used to prevent leaks.",
+          "word_count": 31,
+          "id": "e62632ef0b31",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Seal: animal, excerpt lines 20-20",
+          "score": 0.175225
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test06",
+      "split": "test",
+      "category": "ambiguous",
+      "question": "What is a crane?",
+      "relevant": [
+        "Crane: bird",
+        "Crane: machine"
+      ]
+    },
+    "output": {
+      "question": "What is a crane?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Crane: machine",
+          "page": null,
+          "char_start": 1853,
+          "char_end": 2024,
+          "line_start": 29,
+          "line_end": 29,
+          "text": "A crane is a machine used to lift and move heavy loads. A construction crane may use cables and a rotating arm. This meaning concerns machinery rather than a wetland bird.",
+          "word_count": 31,
+          "id": "568cd8a5b378",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Crane: machine, excerpt lines 29-29",
+          "score": 0.31201
+        },
+        {
+          "section": "Crane: bird",
+          "page": null,
+          "char_start": 1669,
+          "char_end": 1834,
+          "line_start": 26,
+          "line_end": 26,
+          "text": "A crane is a bird with long legs and a long neck. Cranes often feed in wetlands. The word crane also names a lifting machine, which is described in a separate entry.",
+          "word_count": 32,
+          "id": "e4ec29459dc3",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Crane: bird, excerpt lines 26-26",
+          "score": 0.297001
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test07",
+      "split": "test",
+      "category": "specific",
+      "question": "What lifts heavy loads on a construction site?",
+      "relevant": [
+        "Crane: machine"
+      ]
+    },
+    "output": {
+      "question": "What lifts heavy loads on a construction site?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Crane: machine",
+          "page": null,
+          "char_start": 1853,
+          "char_end": 2024,
+          "line_start": 29,
+          "line_end": 29,
+          "text": "A crane is a machine used to lift and move heavy loads. A construction crane may use cables and a rotating arm. This meaning concerns machinery rather than a wetland bird.",
+          "word_count": 31,
+          "id": "568cd8a5b378",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Crane: machine, excerpt lines 29-29",
+          "score": 0.396851
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test08",
+      "split": "test",
+      "category": "specific",
+      "question": "What is an owl?",
+      "relevant": [
+        "Owl"
+      ]
+    },
+    "output": {
+      "question": "What is an owl?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Owl",
+          "page": null,
+          "char_start": 2214,
+          "char_end": 2379,
+          "line_start": 35,
+          "line_end": 35,
+          "text": "An owl is a bird of prey. Many owls are active at night and locate prey using keen hearing and vision. The shape of the feathers can help reduce noise during flight.",
+          "word_count": 32,
+          "id": "0555d06fd778",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Owl, excerpt lines 35-35",
+          "score": 0.168394
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test09",
+      "split": "test",
+      "category": "specific",
+      "question": "How do baleen whales get food?",
+      "relevant": [
+        "Whale"
+      ]
+    },
+    "output": {
+      "question": "How do baleen whales get food?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Whale",
+          "page": null,
+          "char_start": 2389,
+          "char_end": 2596,
+          "line_start": 38,
+          "line_end": 38,
+          "text": "A whale is a marine mammal that breathes air. Baleen whales filter food from water, while toothed whales capture prey with teeth. This definition describes two broad groups rather than listing every species.",
+          "word_count": 33,
+          "id": "dee54ca2f1a4",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Whale, excerpt lines 38-38",
+          "score": 0.388566
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test10",
+      "split": "test",
+      "category": "specific",
+      "question": "Is a dolphin a fish?",
+      "relevant": [
+        "Dolphin"
+      ]
+    },
+    "output": {
+      "question": "Is a dolphin a fish?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Dolphin",
+          "page": null,
+          "char_start": 2608,
+          "char_end": 2757,
+          "line_start": 41,
+          "line_end": 41,
+          "text": "A dolphin is a toothed marine mammal. Dolphins breathe air and many use echolocation underwater. A dolphin is not a fish, although it lives in water.",
+          "word_count": 26,
+          "id": "261d98b50dd5",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Dolphin, excerpt lines 41-41",
+          "score": 0.454225
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test11",
+      "split": "test",
+      "category": "specific",
+      "question": "What is animal migration?",
+      "relevant": [
+        "Migration"
+      ]
+    },
+    "output": {
+      "question": "What is animal migration?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Migration",
+          "page": null,
+          "char_start": 2771,
+          "char_end": 2967,
+          "line_start": 44,
+          "line_end": 44,
+          "text": "Migration is the movement of animals between regions, often following a seasonal cycle. Food, breeding and environmental conditions can affect migration. Different species follow different routes.",
+          "word_count": 26,
+          "id": "5bc27c14b83d",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Migration, excerpt lines 44-44",
+          "score": 0.274379
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test12",
+      "split": "test",
+      "category": "specific",
+      "question": "What is hibernation?",
+      "relevant": [
+        "Hibernation"
+      ]
+    },
+    "output": {
+      "question": "What is hibernation?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Hibernation",
+          "page": null,
+          "char_start": 2983,
+          "char_end": 3155,
+          "line_start": 47,
+          "line_end": 47,
+          "text": "Hibernation is a period of strongly reduced activity and metabolism in some animals. It helps conserve energy when food is scarce. Not every inactive animal is hibernating.",
+          "word_count": 27,
+          "id": "462e009b6c7e",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Hibernation, excerpt lines 47-47",
+          "score": 0.190489
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test13",
+      "split": "test",
+      "category": "specific",
+      "question": "What is a monarchy?",
+      "relevant": [
+        "Monarchy"
+      ]
+    },
+    "output": {
+      "question": "What is a monarchy?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Monarchy",
+          "page": null,
+          "char_start": 3168,
+          "char_end": 3343,
+          "line_start": 50,
+          "line_end": 50,
+          "text": "A monarchy is a system of government in which a monarch is head of state. The monarch may have extensive powers or a mainly ceremonial role, depending on the political system.",
+          "word_count": 31,
+          "id": "11b6d33005cc",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Monarchy, excerpt lines 50-50",
+          "score": 0.201102
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test14",
+      "split": "test",
+      "category": "specific",
+      "question": "Where can vessels anchor in sheltered water?",
+      "relevant": [
+        "Harbor"
+      ]
+    },
+    "output": {
+      "question": "Where can vessels anchor in sheltered water?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Harbor",
+          "page": null,
+          "char_start": 3580,
+          "char_end": 3760,
+          "line_start": 56,
+          "line_end": 56,
+          "text": "A harbor is a sheltered area of water where vessels can anchor. Natural landforms or constructed barriers can protect it from waves. A harbor is a place rather than a type of boat.",
+          "word_count": 33,
+          "id": "da29b3330962",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Harbor, excerpt lines 56-56",
+          "score": 0.373097
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test15",
+      "split": "test",
+      "category": "specific",
+      "question": "What is a glacier?",
+      "relevant": [
+        "Glacier"
+      ]
+    },
+    "output": {
+      "question": "What is a glacier?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Glacier",
+          "page": null,
+          "char_start": 3772,
+          "char_end": 3966,
+          "line_start": 59,
+          "line_end": 59,
+          "text": "A glacier is a large body of ice that moves slowly under its own weight. Glaciers form where accumulated snow persists and becomes compacted. A glacier is different from seasonal snow on a road.",
+          "word_count": 34,
+          "id": "f8ece019c07e",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Glacier, excerpt lines 59-59",
+          "score": 0.325687
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test16",
+      "split": "test",
+      "category": "paraphrase",
+      "question": "Which animal can fly using skin stretched over its fingers?",
+      "relevant": [
+        "Bat: animal"
+      ]
+    },
+    "output": {
+      "question": "Which animal can fly using skin stretched over its fingers?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Bat: animal",
+          "page": null,
+          "char_start": 874,
+          "char_end": 1064,
+          "line_start": 14,
+          "line_end": 14,
+          "text": "A bat is a flying mammal with wings formed by skin stretched over elongated fingers. Many bats use echolocation to locate objects. This animal meaning is different from the sports implement.",
+          "word_count": 31,
+          "id": "cc034b56c8f7",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Bat: animal, excerpt lines 14-14",
+          "score": 0.338864
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test17",
+      "split": "test",
+      "category": "paraphrase",
+      "question": "Which canine has a curly coat?",
+      "relevant": [
+        "Poodle"
+      ]
+    },
+    "output": {
+      "question": "Which canine has a curly coat?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Poodle",
+          "page": null,
+          "char_start": 460,
+          "char_end": 648,
+          "line_start": 8,
+          "line_end": 8,
+          "text": "A poodle is a dog breed with a curly coat. Poodles occur in different sizes. Regular grooming helps maintain the coat. A curly coat alone is not a reliable way to identify every dog breed.",
+          "word_count": 35,
+          "id": "58750c8b054e",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Poodle, excerpt lines 8-8",
+          "score": 0.568801
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test18",
+      "split": "test",
+      "category": "unsupported",
+      "question": "Which poodle medicine treats an ear infection?",
+      "relevant": []
+    },
+    "output": {
+      "question": "Which poodle medicine treats an ear infection?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test19",
+      "split": "test",
+      "category": "unsupported",
+      "question": "Who won the 2025 baseball championship?",
+      "relevant": []
+    },
+    "output": {
+      "question": "Who won the 2025 baseball championship?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Bat: sports",
+          "page": null,
+          "char_start": 1080,
+          "char_end": 1268,
+          "line_start": 17,
+          "line_end": 17,
+          "text": "A bat is an implement used to strike a ball in games such as cricket and baseball. Its shape and material depend on the sport. This meaning refers to equipment rather than a flying mammal.",
+          "word_count": 35,
+          "id": "17cfe230ec97",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Bat: sports, excerpt lines 17-17",
+          "score": 0.181704
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test20",
+      "split": "test",
+      "category": "unsupported",
+      "question": "What is quantum entanglement?",
+      "relevant": []
+    },
+    "output": {
+      "question": "What is quantum entanglement?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test21",
+      "split": "test",
+      "category": "empty",
+      "question": "",
+      "relevant": []
+    },
+    "output": {
+      "question": "",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test22",
+      "split": "test",
+      "category": "stopwords",
+      "question": "the and is",
+      "relevant": []
+    },
+    "output": {
+      "question": "the and is",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test23",
+      "split": "test",
+      "category": "typo",
+      "question": "What is a glacer?",
+      "relevant": [
+        "Glacier"
+      ]
+    },
+    "output": {
+      "question": "What is a glacer?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "no_match",
+      "message": "No passage reached the current matching threshold.",
+      "results": [],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  },
+  {
+    "case": {
+      "id": "test24",
+      "split": "test",
+      "category": "specific",
+      "question": "What animal has a bushy tail and narrow muzzle?",
+      "relevant": [
+        "Fox"
+      ]
+    },
+    "output": {
+      "question": "What animal has a bushy tail and narrow muzzle?",
+      "method": "tfidf",
+      "threshold": 0.15,
+      "status": "passages_found",
+      "message": "Retrieved passages — no generated answer.",
+      "results": [
+        {
+          "section": "Fox",
+          "page": null,
+          "char_start": 2032,
+          "char_end": 2206,
+          "line_start": 32,
+          "line_end": 32,
+          "text": "A fox is a mammal with a narrow muzzle and a bushy tail. Foxes eat varied foods, including small animals and fruit. This short definition does not describe every fox species.",
+          "word_count": 31,
+          "id": "2e6a21cf086d",
+          "source_title": "Synthetic General Reference — Test Edition",
+          "source_url": "",
+          "citation": "Synthetic General Reference — Test Edition | Fox, excerpt lines 32-32",
+          "score": 0.386484
+        }
+      ],
+      "source_title": "Synthetic General Reference — Test Edition",
+      "generated_answer": null
+    }
+  }
+]

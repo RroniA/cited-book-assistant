@@ -1,0 +1,19 @@
+test_ambiguous_bat_retains_both_meanings (test_assistant.RetrievalTests) ... ok
+test_bad_and_zero_data_files (test_assistant.RetrievalTests) ... invalid pdf header: b'inval'
+EOF marker not found
+ok
+test_different_text_has_no_dictionary_assumptions (test_assistant.RetrievalTests) ... ok
+test_duplicate_passages_do_not_fill_result_positions (test_assistant.RetrievalTests) ... ok
+test_every_quote_resolves_to_source_offsets_and_lines (test_assistant.RetrievalTests) ... ok
+test_invalid_parameters (test_assistant.RetrievalTests) ... ok
+test_metric_denominators_and_unsupported_cases (test_assistant.RetrievalTests) ... ok
+test_missing_words_and_empty_questions (test_assistant.RetrievalTests) ... ok
+test_pdf_quotes_map_to_extracted_page_characters (test_assistant.RetrievalTests) ... ok
+test_ranking_is_repeatable (test_assistant.RetrievalTests) ... ok
+test_sidecar_checksums_and_optional_title (test_assistant.RetrievalTests) ... ok
+test_specific_lookup_without_generated_answer (test_assistant.RetrievalTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.011s
+
+OK

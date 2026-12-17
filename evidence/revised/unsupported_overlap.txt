@@ -1,0 +1,12 @@
+$ .venv/bin/python assistant.py ask "Who won the 2025 baseball championship?"
+
+QUESTION: Who won the 2025 baseball championship?
+
+Retrieved passages — no generated answer.
+Scores show word similarity, not answer correctness.
+
+[1] Bat: sports   similarity 0.182
+A bat is an implement used to strike a ball in games such as cricket and baseball.
+Its shape and material depend on the sport. This meaning refers to equipment
+rather than a flying mammal.
+SOURCE: Synthetic General Reference — Test Edition | Bat: sports, excerpt lines 17-17

@@ -1,0 +1,6 @@
+$ .venv/bin/python assistant.py ask "What is a glacer?"
+
+QUESTION: What is a glacer?
+
+No passage reached the current matching threshold.
+Scores show word similarity, not answer correctness.

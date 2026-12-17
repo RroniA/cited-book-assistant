@@ -1,0 +1,26 @@
+{
+  "keyword": {
+    "threshold": 0.4,
+    "cases": 24,
+    "answerable": 19,
+    "unsupported": 5,
+    "precision_at_3": 0.3508771929824561,
+    "recall_at_3": 0.9078947368421053,
+    "reciprocal_rank": 0.9210526315789473,
+    "hit_at_3": 0.9473684210526315,
+    "unsupported_accepted": 0,
+    "median_search_ms": 0.07960400000001089
+  },
+  "tfidf": {
+    "threshold": 0.15,
+    "cases": 24,
+    "answerable": 19,
+    "unsupported": 5,
+    "precision_at_3": 0.3333333333333333,
+    "recall_at_3": 0.8552631578947368,
+    "reciprocal_rank": 0.8947368421052632,
+    "hit_at_3": 0.8947368421052632,
+    "unsupported_accepted": 0.2,
+    "median_search_ms": 0.29420850000000387
+  }
+}

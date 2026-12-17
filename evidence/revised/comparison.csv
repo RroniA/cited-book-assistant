@@ -1,0 +1,49 @@
+id,split,category,question,method,threshold,relevant,latency_ms,precision_at_3,recall_at_3,reciprocal_rank,hit_at_3,unsupported_accepted,found
+test01,test,specific,What is a beagle?,keyword,0.4,"[""Beagle""]",0.09124999999998717,0.3333333333333333,1.0,1.0,1,,"[""Beagle"", ""Dog""]"
+test02,test,specific,Which dog pulls sleds in cold conditions?,keyword,0.4,"[""Husky""]",0.08929100000010237,0.3333333333333333,1.0,1.0,1,,"[""Husky""]"
+test03,test,broad,What dog breeds are described?,keyword,0.4,"[""Dog"", ""Beagle"", ""Poodle"", ""Husky""]",0.0847920000000002,0.3333333333333333,0.25,1.0,1,,"[""Dog""]"
+test04,test,ambiguous,What is a seal?,keyword,0.4,"[""Seal: animal"", ""Seal: closure""]",0.08475000000007782,0.6666666666666666,1.0,1.0,1,,"[""Seal: closure"", ""Seal: animal""]"
+test05,test,specific,How does a rubber ring prevent leaks at a pipe connection?,keyword,0.4,"[""Seal: closure""]",0.08458300000002694,0.3333333333333333,1.0,1.0,1,,"[""Seal: closure""]"
+test06,test,ambiguous,What is a crane?,keyword,0.4,"[""Crane: bird"", ""Crane: machine""]",0.07970800000001166,0.6666666666666666,1.0,1.0,1,,"[""Crane: machine"", ""Crane: bird""]"
+test07,test,specific,What lifts heavy loads on a construction site?,keyword,0.4,"[""Crane: machine""]",0.08733300000007826,0.3333333333333333,1.0,1.0,1,,"[""Crane: machine""]"
+test08,test,specific,What is an owl?,keyword,0.4,"[""Owl""]",0.09049999999999336,0.3333333333333333,1.0,1.0,1,,"[""Owl""]"
+test09,test,specific,How do baleen whales get food?,keyword,0.4,"[""Whale""]",0.08350000000001412,0.3333333333333333,1.0,1.0,1,,"[""Whale""]"
+test10,test,specific,Is a dolphin a fish?,keyword,0.4,"[""Dolphin""]",0.08262500000000284,0.3333333333333333,1.0,1.0,1,,"[""Dolphin""]"
+test11,test,specific,What is animal migration?,keyword,0.4,"[""Migration""]",0.08208300000001056,0.3333333333333333,1.0,0.5,1,,"[""Hibernation"", ""Migration"", ""Seal: closure""]"
+test12,test,specific,What is hibernation?,keyword,0.4,"[""Hibernation""]",0.07725000000002868,0.3333333333333333,1.0,1.0,1,,"[""Hibernation""]"
+test13,test,specific,What is a monarchy?,keyword,0.4,"[""Monarchy""]",0.07862499999999883,0.3333333333333333,1.0,1.0,1,,"[""Monarchy""]"
+test14,test,specific,Where can vessels anchor in sheltered water?,keyword,0.4,"[""Harbor""]",0.08025000000000393,0.3333333333333333,1.0,1.0,1,,"[""Harbor""]"
+test15,test,specific,What is a glacier?,keyword,0.4,"[""Glacier""]",0.07624999999999993,0.3333333333333333,1.0,1.0,1,,"[""Glacier""]"
+test16,test,paraphrase,Which animal can fly using skin stretched over its fingers?,keyword,0.4,"[""Bat: animal""]",0.07950000000001012,0.3333333333333333,1.0,1.0,1,,"[""Bat: animal""]"
+test17,test,paraphrase,Which canine has a curly coat?,keyword,0.4,"[""Poodle""]",0.07645899999997319,0.3333333333333333,1.0,1.0,1,,"[""Poodle""]"
+test18,test,unsupported,Which poodle medicine treats an ear infection?,keyword,0.4,[],0.07616700000001586,,,,,0,[]
+test19,test,unsupported,Who won the 2025 baseball championship?,keyword,0.4,[],0.07470899999995062,,,,,0,[]
+test20,test,unsupported,What is quantum entanglement?,keyword,0.4,[],0.07374999999998355,,,,,0,[]
+test21,test,empty,,keyword,0.4,[],0.005833999999982353,,,,,0,[]
+test22,test,stopwords,the and is,keyword,0.4,[],0.0065839999999761645,,,,,0,[]
+test23,test,typo,What is a glacer?,keyword,0.4,"[""Glacier""]",0.07441600000002158,0.0,0.0,0.0,0,,[]
+test24,test,specific,What animal has a bushy tail and narrow muzzle?,keyword,0.4,"[""Fox""]",0.07899999999994023,0.3333333333333333,1.0,1.0,1,,"[""Fox""]"
+test01,test,specific,What is a beagle?,tfidf,0.15,"[""Beagle""]",0.30487499999998224,0.0,0.0,0.0,0,,[]
+test02,test,specific,Which dog pulls sleds in cold conditions?,tfidf,0.15,"[""Husky""]",0.30083300000005586,0.3333333333333333,1.0,1.0,1,,"[""Husky""]"
+test03,test,broad,What dog breeds are described?,tfidf,0.15,"[""Dog"", ""Beagle"", ""Poodle"", ""Husky""]",0.3186250000000168,0.3333333333333333,0.25,1.0,1,,"[""Dog""]"
+test04,test,ambiguous,What is a seal?,tfidf,0.15,"[""Seal: animal"", ""Seal: closure""]",0.30766699999995595,0.6666666666666666,1.0,1.0,1,,"[""Seal: closure"", ""Seal: animal""]"
+test05,test,specific,How does a rubber ring prevent leaks at a pipe connection?,tfidf,0.15,"[""Seal: closure""]",0.3151670000000051,0.3333333333333333,1.0,1.0,1,,"[""Seal: closure"", ""Seal: animal""]"
+test06,test,ambiguous,What is a crane?,tfidf,0.15,"[""Crane: bird"", ""Crane: machine""]",0.2969999999999917,0.6666666666666666,1.0,1.0,1,,"[""Crane: machine"", ""Crane: bird""]"
+test07,test,specific,What lifts heavy loads on a construction site?,tfidf,0.15,"[""Crane: machine""]",0.2931250000000052,0.3333333333333333,1.0,1.0,1,,"[""Crane: machine""]"
+test08,test,specific,What is an owl?,tfidf,0.15,"[""Owl""]",0.3041660000000501,0.3333333333333333,1.0,1.0,1,,"[""Owl""]"
+test09,test,specific,How do baleen whales get food?,tfidf,0.15,"[""Whale""]",0.2913329999999492,0.3333333333333333,1.0,1.0,1,,"[""Whale""]"
+test10,test,specific,Is a dolphin a fish?,tfidf,0.15,"[""Dolphin""]",0.30695899999999554,0.3333333333333333,1.0,1.0,1,,"[""Dolphin""]"
+test11,test,specific,What is animal migration?,tfidf,0.15,"[""Migration""]",0.28874999999994877,0.3333333333333333,1.0,1.0,1,,"[""Migration""]"
+test12,test,specific,What is hibernation?,tfidf,0.15,"[""Hibernation""]",0.28458399999997663,0.3333333333333333,1.0,1.0,1,,"[""Hibernation""]"
+test13,test,specific,What is a monarchy?,tfidf,0.15,"[""Monarchy""]",0.2947080000000879,0.3333333333333333,1.0,1.0,1,,"[""Monarchy""]"
+test14,test,specific,Where can vessels anchor in sheltered water?,tfidf,0.15,"[""Harbor""]",0.310208000000034,0.3333333333333333,1.0,1.0,1,,"[""Harbor""]"
+test15,test,specific,What is a glacier?,tfidf,0.15,"[""Glacier""]",0.2937499999999815,0.3333333333333333,1.0,1.0,1,,"[""Glacier""]"
+test16,test,paraphrase,Which animal can fly using skin stretched over its fingers?,tfidf,0.15,"[""Bat: animal""]",0.29687499999997424,0.3333333333333333,1.0,1.0,1,,"[""Bat: animal""]"
+test17,test,paraphrase,Which canine has a curly coat?,tfidf,0.15,"[""Poodle""]",0.29125000000007617,0.3333333333333333,1.0,1.0,1,,"[""Poodle""]"
+test18,test,unsupported,Which poodle medicine treats an ear infection?,tfidf,0.15,[],0.2946670000000262,,,,,0,[]
+test19,test,unsupported,Who won the 2025 baseball championship?,tfidf,0.15,[],0.2898339999999333,,,,,1,"[""Bat: sports""]"
+test20,test,unsupported,What is quantum entanglement?,tfidf,0.15,[],0.2915420000000335,,,,,0,[]
+test21,test,empty,,tfidf,0.15,[],0.005708999999964881,,,,,0,[]
+test22,test,stopwords,the and is,tfidf,0.15,[],0.006584000000087187,,,,,0,[]
+test23,test,typo,What is a glacer?,tfidf,0.15,"[""Glacier""]",0.28183400000003633,0.0,0.0,0.0,0,,[]
+test24,test,specific,What animal has a bushy tail and narrow muzzle?,tfidf,0.15,"[""Fox""]",0.2899580000000901,0.3333333333333333,1.0,1.0,1,,"[""Fox""]"

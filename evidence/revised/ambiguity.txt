@@ -1,0 +1,18 @@
+$ .venv/bin/python assistant.py ask "What is a seal?"
+
+QUESTION: What is a seal?
+
+Retrieved passages — no generated answer.
+Scores show word similarity, not answer correctness.
+
+[1] Seal: closure   similarity 0.310
+A seal is a closure that prevents liquid or gas from passing through a joint. A
+rubber ring can form a seal around a pipe connection. This meaning concerns a
+barrier rather than an animal.
+SOURCE: Synthetic General Reference — Test Edition | Seal: closure, excerpt lines 23-23
+
+[2] Seal: animal   similarity 0.161
+A seal is a marine mammal with flippers. Seals spend time in water and rest on
+land or ice. This animal meaning is different from a closure used to prevent
+leaks.
+SOURCE: Synthetic General Reference — Test Edition | Seal: animal, excerpt lines 20-20

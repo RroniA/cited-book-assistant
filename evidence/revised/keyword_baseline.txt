@@ -1,0 +1,12 @@
+$ .venv/bin/python assistant.py ask "What is a glacier?" --method keyword
+
+QUESTION: What is a glacier?
+
+Retrieved passages — no generated answer.
+Scores show word similarity, not answer correctness.
+
+[1] Glacier   similarity 1.000
+A glacier is a large body of ice that moves slowly under its own weight. Glaciers
+form where accumulated snow persists and becomes compacted. A glacier is different
+from seasonal snow on a road.
+SOURCE: Synthetic General Reference — Test Edition | Glacier, excerpt lines 59-59

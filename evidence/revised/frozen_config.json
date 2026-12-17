@@ -1,0 +1,18 @@
+{
+  "top_k": 3,
+  "thresholds": {
+    "keyword": 0.4,
+    "tfidf": 0.15
+  },
+  "candidates": [
+    0.05,
+    0.08,
+    0.15,
+    0.25,
+    0.4,
+    0.6
+  ],
+  "selection": "Maximize dev MRR minus dev unsupported acceptance; tie: smaller threshold.",
+  "query_sha256": "dd26dcc3e56ca9cce0677b768cfac6f4849e01335e8a44c2bbe0f8bb5316b0e7",
+  "book_sha256": "6bdb568e7ae168e1576d0bb9fd0f8947536f505bb65919ca1906f355b59b9be7"
+}

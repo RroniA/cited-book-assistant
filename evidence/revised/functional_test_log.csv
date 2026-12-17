@@ -1,0 +1,10 @@
+case,expected,actual,result
+normal lookup,Top entry Owl; generated answer null,Top entry Owl; generated answer None,PASS
+empty/absent query: '',0 passages,0 passages,PASS
+empty/absent query: 'the and is',0 passages,0 passages,PASS
+empty/absent query: 'quantum entanglement',0 passages,0 passages,PASS
+duplicate content,1 distinct passage,1 distinct passages,PASS
+ambiguous word,Both seal meanings,"[""Seal: animal"", ""Seal: closure""]",PASS
+zero-data book,ValueError,ValueError,PASS
+missing book,FileNotFoundError,FileNotFoundError,PASS
+unsupported overlapping question,0 passages supporting championship winner,1 passages returned; none names the winner,FAIL
